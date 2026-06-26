@@ -1,7 +1,6 @@
 # 👋 Hello, I'm Carl
 ### Solutions Architect & Senior Cloud Native Engineer @ Elastisys
 
-Specializing in Managed Kubernetes & European Sovereignty.
 
 I help organizations navigate the complexities of Cloud Native transformations, focusing on security, scalability, and Elastisys flagship product Welkin.
 
